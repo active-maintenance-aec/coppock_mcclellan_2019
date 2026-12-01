@@ -15,3 +15,6 @@ report/maintained/
 **/*.quarto_ipynb
 
 .DS_Store
+
+# Rendering README.qmd writes the report here too; the tracked copy is report/.
+/coppock_mcclellan_2019_report.pdf
